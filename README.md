@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # FRAMECORE
 ## Inside Multimedia Computing: A Multi-Vendor DVR/NVR Forensics Platform
 
