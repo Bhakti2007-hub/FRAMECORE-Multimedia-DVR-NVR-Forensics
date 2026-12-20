@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fc-dark-plum: #160d18;
+  --fc-plum-secondary: #211624;
+  --fc-deep-burgundy: #35152d;
+  --fc-royal-purple: #63305d;
+  --fc-burnt-orange: #e07836;
+  --fc-warm-ivory: #f0d9c7;
+  --fc-muted-lavender: #9a7895;
+  --fc-primary-text: #d9c9d6;
+  --fc-border: #493344;
+  --fc-light-surface: #f3eaef;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--fc-dark-plum);
+    color: var(--fc-primary-text);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    color: var(--fc-warm-ivory);
+    letter-spacing: -0.015em;
+  }
+}
+
+.ws-ruler-grid {
+  background-image: linear-gradient(to right, rgba(154, 120, 149, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(154, 120, 149, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.ws-timeline-ticks {
+  background-image: repeating-linear-gradient(
+    to right,
+    #493344 0px,
+    #493344 1px,
+    transparent 1px,
+    transparent 24px
+  );
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--fc-dark-plum);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--fc-border);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fc-royal-purple);
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment
+.env
+backend/.env
+frontend/.env.local
+
+# Controlled evidence storage & local database
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
