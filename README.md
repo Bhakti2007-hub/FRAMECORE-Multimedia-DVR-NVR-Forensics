@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FRAMECORE
 ## Inside Multimedia Computing: A Multi-Vendor DVR/NVR Forensics Platform
 
@@ -140,3 +141,7 @@ GitHub: [Bhakti2007-hub](https://github.com/Bhakti2007-hub)
 ---
 
 *FRAMECORE — A closer examination of multimedia evidence through computing.*
+=======
+# FRAMECORE-Multimedia-DVR-NVR-Forensics
+A multimedia computing and digital forensics platform for multi-vendor DVR/NVR video analysis, frame examination, timeline reconstruction, metadata inspection, and evidence integrity verification.
+>>>>>>> c775cab78d6a8e24b19e18860016121657c74204
